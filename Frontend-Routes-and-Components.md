@@ -1,7 +1,7 @@
 
-/
-Splash
-/login
+* /
+* Splash
+*/login
 SessionForm
 /signup
 SessionForm
