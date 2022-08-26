@@ -12,6 +12,13 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+* has one cart_items
+* has many product
+
+
 ## cart_items
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -21,6 +28,12 @@
 | quantity    | bigint    | not null                  |
 | updated_at  | datetime  | not null                  |
 | created_at  | datetime  | not null                  |
+
+* user_id references users
+* index on author_id
+* product_id references products
+* belongs to user
+* belongs to product
 
 ## products
 | column name     | data type | details               |
@@ -34,6 +47,7 @@
 | product_details | text      |                       |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+
 
 ## reviews
 | column name | data type | details               |
