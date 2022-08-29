@@ -15,16 +15,17 @@
                   userId: 1,
                   productId: 1,
                   price: 15,
-                  size: "Small".......
+                  quantity: 1
                 }
               },
        products: {
              1: {
                   id: 1,
                   name: 'example2',
-                  description: 'example3',
-                  size: 'S',.........
-                  price: 15
+                  price: 15,
+                  category: 'example3',
+                  description: 'example4',
+                  product_details: 'example5'
                 }
               },
      reviews: {
