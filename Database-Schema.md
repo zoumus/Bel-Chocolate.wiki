@@ -27,7 +27,7 @@
 | `product_id`  | bigint    | not null, indexed, foreign key       |
 | `price`       | bigint    | not null                             |
 | `quantity`    | bigint    | not null                             |
-| `created_at`  | datetimr  | not null                             |
+| `created_at`  | datetime  | not null                             |
 | `updated_at`  | datetime  | not null                             |
 
 * `user_id` references `users`
