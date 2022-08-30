@@ -38,6 +38,13 @@
                   productId: 1
                 }
              }
+   categories: {
+             1: {
+                  id: 1,
+                  name: 'example6',
+                  productId: 1
+                }
+             }
           },
  session: {
             currentUser: 1
