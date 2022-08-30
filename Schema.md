@@ -23,8 +23,8 @@
 | column name | data type | details                  |
 |-------------|-----------|--------------------------|
 | id          | bigint    | not null, primary key    |
-| user_id     | bigint    | not null, unique         |
-| product_id  | bigint    | not null, unique         |
+| user_id     | bigint    | not null, indexed        |
+| product_id  | bigint    | not null, indexed        |
 | price       | bigint    | not null                 |
 | quantity    | bigint    | not null                 |
 | created_at  | datetimr  | not null                 |
@@ -57,10 +57,10 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | bigint    | not null, primary key |
-| user_id     | bigint    | not null unique       |
-| product_id  | bigint    | not null unique       |
+| user_id     | bigint    | not null indexed      |
+| product_id  | bigint    | not null indexed      |
 | rating      | bigint    | not null              |
-| body        | text      | not null                      |
+| body        | text      | not null              |
 | title       | string    | not null              |
 | updated_at  | datetime  | not null              |
 | created_at  | datetime  | not null              |
@@ -68,5 +68,17 @@
 * user_id references users
 * product_id references teas
 * belongs_to user
+* belongs_to product
+
+## categories
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| name        | string    | not null              |
+| product_id  | bigint    | not null, indexed     |
+| created_at  | date time | not null              |
+| updated_at  | datetime  | not null              |
+
+* product_id references products
 * belongs_to product
 
