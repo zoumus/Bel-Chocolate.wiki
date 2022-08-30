@@ -1,3 +1,3 @@
-Welcome to the Belaid-Chocolate wiki!
+Welcome to the Bel Chocolate wiki!
 
 
