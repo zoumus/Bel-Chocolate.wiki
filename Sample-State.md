@@ -1,4 +1,4 @@
-
+```javascript
 {
  entities: {
        users: {
@@ -47,3 +47,4 @@
             reviewForm: ['Review cannot be blank']
           }
 }
+```
