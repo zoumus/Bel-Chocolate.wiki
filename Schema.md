@@ -23,8 +23,8 @@
 | column name   | data type | details                              |
 |---------------|-----------|--------------------------------------|
 | `id`          | bigint    | not null, primary key                |
-| `user_id`     | bigint    | not null, indexed, foreign_key       |
-| `product_id`  | bigint    | not null, indexed, foreign_key       |
+| `user_id`     | bigint    | not null, indexed, foreign key       |
+| `product_id`  | bigint    | not null, indexed, foreign key       |
 | `price`       | bigint    | not null                             |
 | `quantity`    | bigint    | not null                             |
 | `created_at`  | datetimr  | not null                             |
@@ -57,8 +57,8 @@
 | column name   | data type | details                            |
 |---------------|-----------|------------------------------------|
 | `id`          | bigint    | not null, primary key              |
-| `user_id`     | bigint    | not null indexed, foreign_key      |
-| `product_id`  | bigint    | not null indexed, foreign_key      |
+| `user_id`     | bigint    | not null indexed, foreign key      |
+| `product_id`  | bigint    | not null indexed, foreign key      |
 | `rating`      | bigint    | not null                           |
 | `body`        | text      | not null                           |
 | `title`       | string    | not null                           |
@@ -75,7 +75,7 @@
 |---------------|-----------|------------------------------------|
 | `id`          | bigint    | not null, primary key              |
 | `name`        | string    | not null                           |
-| `product_id`  | bigint    | not null, indexed, foreign_key     |
+| `product_id`  | bigint    | not null, indexed, foreign key     |
 | `created_at`  | date time | not null                           |
 | `updated_at`  | datetime  | not null                           |
 
