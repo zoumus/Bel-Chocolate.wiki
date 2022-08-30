@@ -2,8 +2,8 @@
 # Postgres Database Schema
 
 ## `users`
-| column name     | data type | details                  |
-|-----------------|-----------|--------------------------|
+| column name       | data type | details                  |
+|-------------------|-----------|--------------------------|
 | `id`              | bigint    | not null, primary key    |
 | `first_name`      | string    | not null                 |
 | `last_name`       | string    | not null                 |
@@ -20,15 +20,15 @@
 
 
 ## `cart_items`
-| column name | data type | details                  |
-|-------------|-----------|--------------------------|
-| `id`          | bigint    | not null, primary key    |
-| `user_id`     | bigint    | not null, indexed        |
-| `product_id`  | bigint    | not null, indexed        |
-| `price`       | bigint    | not null                 |
-| `quantity`    | bigint    | not null                 |
-| `created_at`  | datetimr  | not null                 |
-| `updated_at`  | datetime  | not null                 |
+| column name   | data type | details                              |
+|---------------|-----------|--------------------------------------|
+| `id`          | bigint    | not null, primary key                |
+| `user_id`     | bigint    | not null, indexed, foreign_key       |
+| `product_id`  | bigint    | not null, indexed, foreign_key       |
+| `price`       | bigint    | not null                             |
+| `quantity`    | bigint    | not null                             |
+| `created_at`  | datetimr  | not null                             |
+| `updated_at`  | datetime  | not null                             |
 
 * `user_id` references `users`
 * index on `user_id`
@@ -37,8 +37,8 @@
 * `belongs to product`
 
 ## `products`
-| column name     | data type | details               |
-|-----------------|-----------|-----------------------|
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
 | `id`              | bigint    | not null, primary key |
 | `name`            | string    | not null, unique      |
 | `price`           | float     | not null              |
@@ -54,16 +54,16 @@
 
 
 ## `reviews`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`          | bigint    | not null, primary key |
-| `user_id`     | bigint    | not null indexed      |
-| `product_id`  | bigint    | not null indexed      |
-| `rating`      | bigint    | not null              |
-| `body`        | text      | not null              |
-| `title`       | string    | not null              |
-| `updated_at`  | datetime  | not null              |
-| `created_at`  | datetime  | not null              |
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | bigint    | not null, primary key              |
+| `user_id`     | bigint    | not null indexed, foreign_key      |
+| `product_id`  | bigint    | not null indexed, foreign_key      |
+| `rating`      | bigint    | not null                           |
+| `body`        | text      | not null                           |
+| `title`       | string    | not null                           |
+| `updated_at`  | datetime  | not null                           |
+| `created_at`  | datetime  | not null                           |
 
 * `user_id` references `users`
 * `product_id` references `teas`
@@ -71,13 +71,13 @@
 * `belongs_to product`
 
 ## `categories`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`          | bigint    | not null, primary key |
-| `name`        | string    | not null              |
-| `product_id`  | bigint    | not null, indexed     |
-| `created_at`  | date time | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | bigint    | not null, primary key              |
+| `name`        | string    | not null                           |
+| `product_id`  | bigint    | not null, indexed, foreign_key     |
+| `created_at`  | date time | not null                           |
+| `updated_at`  | datetime  | not null                           |
 
 * `product_id` references `products`
 * `belongs_to product`
