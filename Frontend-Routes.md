@@ -1,6 +1,6 @@
 
 * /
- * Splash
+ ** Splash
 * /account/login
  * SessionForm
 * /account/signup
