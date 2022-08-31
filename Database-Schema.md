@@ -91,8 +91,8 @@
 | user_id     | bigint    | not null, indexed     |
 | review_id   | bigint    | not null, indexed     |
 | helpful     | boolean   | default false         |
-| quantity    | bigint    | not null              |
-| created_at  | datetimr  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `user_id` references `users`
 * `review_id` references `reviews`
