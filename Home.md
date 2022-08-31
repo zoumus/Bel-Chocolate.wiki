@@ -1,5 +1,7 @@
 Welcome to the Bel Chocolate wiki!
 
+[Bel Chocolate Heroku] (doesn't work right now)
+
 # Bel Chocolate Proposal
 
 * [MVP List](https://github.com/zoumus/Bel-Chocolate/wiki/MVP-List)
