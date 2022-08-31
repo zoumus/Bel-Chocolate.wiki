@@ -17,6 +17,7 @@
 * index on `session_token, unique: true`
 * `has many cart_items`
 * `has many reviews`
+* `has_many helpful_reviews`
 
 
 ## `cart_items`
@@ -69,6 +70,7 @@
 * `product_id` references `teas`
 * `belongs_to user`
 * `belongs_to product`
+* `has_many helpful_reviews`
 
 ## `categories`
 | column name   | data type | details                            |
@@ -81,4 +83,20 @@
 
 * `product_id` references `products`
 * `belongs_to product`
+
+## `helpful_reviews`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| user_id     | bigint    | not null, indexed     |
+| review_id   | bigint    | not null, indexed     |
+| helpful     | boolean   | default false         |
+| quantity    | bigint    | not null              |
+| created_at  | datetimr  | not null              |
+
+* `user_id` references `users`
+* `review_id` references `reviews`
+* `belongs_to users`
+* `belongs_to reviews`
+
 
