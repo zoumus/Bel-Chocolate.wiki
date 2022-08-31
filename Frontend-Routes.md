@@ -1,6 +1,6 @@
 
 * /
- ** Splash
+ * Splash
 * /account/login
  * SessionForm
 * /account/signup
@@ -9,7 +9,6 @@
  * UserProfile
 * /product/productId
  * ProductIndexItem
-
  * ProductItem
 * /cartItems/cartItemId
  * CartIndex
