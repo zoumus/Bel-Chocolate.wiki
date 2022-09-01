@@ -18,11 +18,13 @@ Bel Chocolate, a Topogato clone, is a modern online chocolate store offering dis
 * Logged in users can add items to cart
 * Logged in users can view items in their cart
 * Logged in users can delete or update items in their cart
-## 6. Profile (09/10/2022, 1 day)
+## 6. Search Items (09/12/2018, 1 day)
+* Users can search for specific items
+## 7. Production README (09/14/2018, 0.5 days)
+
+# Bonus Features:
+## Profile
 * Users can view their profile and edit basic information
-## 7. Comments (09/11/22, 1 day)
+## Comments
 * Users can write a review on the product
 * users can edit update and delete the review
-## 8. Search Items (09/12/2018, 1 day)
-* Users can search for specific items
-## 9. Production README (09/14/2018, 0.5 days)
