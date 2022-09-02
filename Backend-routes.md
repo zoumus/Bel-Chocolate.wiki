@@ -7,7 +7,7 @@
 ## **users**
 * `GET /api/users` - returns user information of history orders
 * `POST /api/users` - sign up
-* `PATCH`
+
 ## **session**
 * `GET/api/session/:id` - show
 * `POST /api/session` - login
