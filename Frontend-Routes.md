@@ -14,6 +14,9 @@
 * /product/:productId
   * ProductIndexItem
   * ProductItem
+ 
+* /collections/:categoryId
+  * ProductIndexCategory
 
 * /cartItems/:cartItemId
   * CartIndex
