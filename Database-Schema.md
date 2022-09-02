@@ -25,7 +25,7 @@
 |---------------|-----------|--------------------------------------|
 | `id`          | bigint    | not null, primary key                |
 | `user_id`     | bigint    | not null, indexed, foreign key       |
-| `product_id`  | integer   | not null, indexed, foreign key       |
+| `product_id`  | bigint    | not null, indexed, foreign key       |
 | `quantity`    | integer   | not null                             |
 | `created_at`  | datetime  | not null                             |
 | `updated_at`  | datetime  | not null                             |
@@ -58,7 +58,7 @@
 |---------------|-----------|------------------------------------|
 | `id`          | bigint    | not null, primary key              |
 | `user_id`     | bigint    | not null indexed, foreign key      |
-| `product_id`  | integer   | not null indexed, foreign key      |
+| `product_id`  | bigint    | not null indexed, foreign key      |
 | `rating`      | integer   | not null                           |
 | `body`        | text      | not null                           |
 | `title`       | string    | not null                           |
@@ -85,7 +85,7 @@
 |-------------|-----------|-----------------------|
 | id          | bigint    | not null, primary key |
 | user_id     | bigint    | not null, indexed     |
-| review_id   | integer   | not null, indexed     |
+| review_id   | bigint    | not null, indexed     |
 | helpful     | boolean   | default false         |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
