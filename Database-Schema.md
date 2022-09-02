@@ -42,7 +42,7 @@
 | `id`              | bigint    | not null, primary key |
 | `name`            | string    | not null, unique      |
 | `price`           | float     | not null              |
-| `category`        | string    |                       |
+| `category_id`     |  bigint   |                       |
 | `body`            | text      |                       |
 | `description`     | text      |                       |
 | `product_details` | text      |                       |
