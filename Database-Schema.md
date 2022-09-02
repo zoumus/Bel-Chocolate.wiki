@@ -66,7 +66,7 @@
 | `created_at`  | datetime  | not null                           |
 
 * `user_id` references `users`
-* `product_id` references `teas`
+* `product_id` references `products`
 * `belongs_to user`
 * `belongs_to product`
 * `has_many helpful_reviews`
