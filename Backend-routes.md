@@ -7,7 +7,6 @@
 ## **users**
 * `GET /api/users` - returns user information of history orders
 * `POST /api/users` - sign up
-
 ## **session**
 * `GET/api/session/:id` - show
 * `POST /api/session` - login
@@ -19,6 +18,7 @@
 ## **products**
 * `GET /api/products` - returns all products 
 * `GET /api/products/:id` - returns product and product's reviews
+* `GET/api/categories/:categoryId/products - all product by categoryId
 ## **reviews**
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - edits a review
