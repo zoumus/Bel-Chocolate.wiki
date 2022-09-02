@@ -37,7 +37,7 @@
                   userId: 1,
                   productId: 1
                 }
-             }
+             },
    categories: {
              1: {
                   id: 1,
