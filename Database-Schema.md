@@ -25,8 +25,8 @@
 |---------------|-----------|--------------------------------------|
 | `id`          | bigint    | not null, primary key                |
 | `user_id`     | bigint    | not null, indexed, foreign key       |
-| `product_id`  | bigint    | not null, indexed, foreign key       |
-| `quantity`    | bigint    | not null                             |
+| `product_id`  | integer   | not null, indexed, foreign key       |
+| `quantity`    | integer   | not null                             |
 | `created_at`  | datetime  | not null                             |
 | `updated_at`  | datetime  | not null                             |
 
@@ -58,8 +58,8 @@
 |---------------|-----------|------------------------------------|
 | `id`          | bigint    | not null, primary key              |
 | `user_id`     | bigint    | not null indexed, foreign key      |
-| `product_id`  | bigint    | not null indexed, foreign key      |
-| `rating`      | bigint    | not null                           |
+| `product_id`  | integer   | not null indexed, foreign key      |
+| `rating`      | integer   | not null                           |
 | `body`        | text      | not null                           |
 | `title`       | string    | not null                           |
 | `updated_at`  | datetime  | not null                           |
@@ -76,19 +76,16 @@
 |---------------|-----------|------------------------------------|
 | `id`          | bigint    | not null, primary key              |
 | `name`        | string    | not null                           |
-| `product_id`  | bigint    | not null, indexed, foreign key     |
 | `created_at`  | date time | not null                           |
 | `updated_at`  | datetime  | not null                           |
 
-* `product_id` references `products`
-* `belongs_to product`
 
 ## `helpful_reviews`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | bigint    | not null, primary key |
 | user_id     | bigint    | not null, indexed     |
-| review_id   | bigint    | not null, indexed     |
+| review_id   | integer   | not null, indexed     |
 | helpful     | boolean   | default false         |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
