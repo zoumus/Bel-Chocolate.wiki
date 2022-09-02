@@ -12,11 +12,12 @@
   * UserProfile
 
 * /product/:productId
+  * ProductIndex
   * ProductIndexItem
-  * ProductItem
  
 * /collections/:categoryId
   * ProductIndexCategory
+  * ProductIndexItem
 
 * /cartItems/:cartItemId
   * CartIndex
