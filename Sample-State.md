@@ -23,7 +23,7 @@
                   id: 1,
                   name: 'example2',
                   price: 15,
-                  category: 'example3',
+                  categoryId: 1,
                   description: 'example4',
                   productDetails: 'example5'
                 }
@@ -46,7 +46,8 @@
              }
           },
  session: {
-            currentUser: 1
+            user: null
+
           },
   errors: {
             login: ['Invalid email or password'],
