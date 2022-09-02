@@ -12,10 +12,10 @@
 * `GET/api/session/:id` - show
 * `POST /api/session` - login
 * `DELETE /api/session` - logout
-## **cartItems**
-* `GET /api/cartItems` - returns list of cart items
-* `POST /api/cartItems` - adds a cart item
-* `DELETE /api/cartItem/:id` - deletes a cart item
+## **cart_items**
+* `GET /api/cart_items` - returns list of cart items
+* `POST /api/cart_items` - adds a cart item
+* `DELETE /api/cart_item/:id` - deletes a cart item
 ## **products**
 * `GET /api/products` - returns all products 
 * `GET /api/products/:id` - returns product and product's reviews
