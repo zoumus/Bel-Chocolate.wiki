@@ -18,7 +18,7 @@
 ## **products**
 * `GET /api/products` - returns all products 
 * `GET /api/products/:id` - returns product and product's reviews
-* `GET/api/categories/:categoryId/products - all product by categoryId
+* `GET/api/categories/:categoryId/products` - all product by categoryId
 ## **reviews**
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - edits a review
