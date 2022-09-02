@@ -4,8 +4,8 @@
        users: {
              1: {
                   id: 1,
-                  first_name: "Demo",
-                  last_name: "User",
+                  firstName: "Demo",
+                  lastName: "User",
                   email: 'example1'
                 }
               },
@@ -25,7 +25,7 @@
                   price: 15,
                   category: 'example3',
                   description: 'example4',
-                  product_details: 'example5'
+                  productDetails: 'example5'
                 }
               },
      reviews: {
@@ -42,7 +42,6 @@
              1: {
                   id: 1,
                   name: 'example6',
-                  productId: 1
                 }
              }
           },
