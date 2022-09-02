@@ -8,14 +8,14 @@
 * /account/signup
   * SessionForm
 
-* /users/userId
+* /users/:userId
   * UserProfile
 
-* /product/productId
+* /product/:productId
   * ProductIndexItem
   * ProductItem
 
-* /cartItems/cartItemId
+* /cartItems/:cartItemId
   * CartIndex
   * CartIndexId
   
