@@ -26,7 +26,6 @@
 | `id`          | bigint    | not null, primary key                |
 | `user_id`     | bigint    | not null, indexed, foreign key       |
 | `product_id`  | bigint    | not null, indexed, foreign key       |
-| `price`       | bigint    | not null                             |
 | `quantity`    | bigint    | not null                             |
 | `created_at`  | datetime  | not null                             |
 | `updated_at`  | datetime  | not null                             |
