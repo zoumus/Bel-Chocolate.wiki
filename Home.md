@@ -1,6 +1,6 @@
 Welcome to the Bel Chocolate wiki!
 
-[live link]()
+[Live Link](https://bel-chocolate.herokuapp.com/)
 
 # Bel Chocolate Proposal
 
